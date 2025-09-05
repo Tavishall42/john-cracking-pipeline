@@ -1,0 +1,11 @@
+*.pot
+*.rec
+*.log
+john-pipeline-logs/
+*.hash
+*.zip.hash
+*.rar.hash
+*.7z.hash
+*.pdf.hash
+*.office.hash
+john-cracked-results.txt
