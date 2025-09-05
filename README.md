@@ -13,3 +13,8 @@ This is a Bash helper script that wraps [John the Ripper](https://www.openwall.c
 ```bash
 ./john_multi_pipeline.sh <file-or-folder>
 
+## 🛠 Skills Demonstrated
+- **Bash scripting**: wrote a modular script with functions, error handling, and logging
+- **Git & GitHub**: version control, project structure, documentation
+- **Password auditing techniques (with permission)**: used John the Ripper with SecLists wordlists, rulesets, and loopback
+- **Automation & pipelines**: automated multi-stage cracking workflows and result reporting
